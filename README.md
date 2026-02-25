@@ -1,0 +1,1 @@
+This is a side quest, guided project available on Boot.dev.
